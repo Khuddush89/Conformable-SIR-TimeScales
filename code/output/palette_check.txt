@@ -1,0 +1,49 @@
+Palette check: Machado et al. (2009) dichromacy at severity 100,
+distances in CAM02-UCS, contrast ratios per WCAG 2.1.
+
+Series colours (lines, markers, bar and area edges)
+  S=#1d4ed8  I=#dc2626  R=#059669  N=#1f2937
+    normal         closest pair  32.4 CAM02-UCS units  (S vs N)
+    deuteranomaly  closest pair  18.0 CAM02-UCS units  (I vs R)
+    protanomaly    closest pair  21.3 CAM02-UCS units  (I vs R)
+    tritanomaly    closest pair  17.3 CAM02-UCS units  (S vs R)
+    contrast vs panel  S 6.29:1  I 4.53:1  R 3.54:1  N 13.78:1
+
+Tinted fills of bars and areas
+  S=#99afed  I=#ef9d9d  R=#8ed0bc
+    normal         closest pair  27.9 CAM02-UCS units  (S vs R)
+    deuteranomaly  closest pair   8.5 CAM02-UCS units  (I vs R)
+    protanomaly    closest pair  10.6 CAM02-UCS units  (I vs R)
+    tritanomaly    closest pair   8.4 CAM02-UCS units  (S vs R)
+    contrast vs panel  S 2.02:1  I 1.97:1  R 1.66:1
+
+Positivity region fills (figure 5a)
+  both=#daefb9  only (P1)=#c3ebfc  only (P2)=#fbab73  neither=#fadae1
+    normal         closest pair  20.6 CAM02-UCS units  (both vs neither)
+    deuteranomaly  closest pair  11.0 CAM02-UCS units  (both vs neither)
+    protanomaly    closest pair   8.1 CAM02-UCS units  (only (P1) vs neither)
+    tritanomaly    closest pair  12.8 CAM02-UCS units  (both vs only (P1))
+    contrast vs panel  both 1.16:1  only (P1) 1.19:1  only (P2) 1.76:1  neither 1.22:1
+
+Conformable order ramp (figure 4)
+  beta=0.55=#471063  beta=0.65=#433e85  beta=0.75=#32648e  beta=0.85=#24868e  beta=0.95=#22a884  beta=1.00=#58c765
+    normal         closest pair  16.7 CAM02-UCS units  (beta=0.65 vs beta=0.75)
+    deuteranomaly  closest pair  10.1 CAM02-UCS units  (beta=0.55 vs beta=0.65)
+    protanomaly    closest pair  12.5 CAM02-UCS units  (beta=0.55 vs beta=0.65)
+    tritanomaly    closest pair   9.5 CAM02-UCS units  (beta=0.95 vs beta=1.00)
+    contrast vs panel  beta=0.55 12.97:1  beta=0.65 8.73:1  beta=0.75 5.90:1  beta=0.85 4.03:1  beta=0.95 2.82:1  beta=1.00 2.02:1
+    L* (normal)    18.4   30.2   40.8   51.2   61.7   72.1
+    L* (deuter)    19.2   29.5   39.3   49.4   59.7   70.5
+    L* (protan)    18.4   31.3   42.9   53.7   64.3   74.3
+    L* (tritan)    19.2   30.9   41.7   52.4   62.4   71.6
+
+Step sizes (figure 5b, 5c)
+  h=0.5=#059669  h=1.0=#1d4ed8  h=1.2=#ea580c  h=1.4=#dc2626
+    normal         closest pair  13.7 CAM02-UCS units  (h=1.2 vs h=1.4)
+    deuteranomaly  closest pair   9.1 CAM02-UCS units  (h=1.2 vs h=1.4)
+    protanomaly    closest pair  14.1 CAM02-UCS units  (h=1.2 vs h=1.4)
+    tritanomaly    closest pair   6.8 CAM02-UCS units  (h=1.2 vs h=1.4)
+    contrast vs panel  h=0.5 3.54:1  h=1.0 6.29:1  h=1.2 3.34:1  h=1.4 4.53:1
+
+The order ramp is read by lightness, which increases monotonically
+with beta in every row above; hue is a secondary cue there.

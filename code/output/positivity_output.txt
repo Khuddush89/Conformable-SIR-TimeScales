@@ -1,0 +1,7 @@
+2000/2000 random admissible one-step trials passed
+Maximum population-sum error: 8.882e-16
+h=0.5: first state [8.73251748e-01 1.55400155e-03 1.94250194e-04], strict conditions hold=True
+h=1.0: first state [0.7425669  0.00594648 0.00148662], strict conditions hold=True
+h=1.2: first state [ 0.71870504 -0.01438849 -0.00431655], strict conditions hold=False
+h=1.4: first state [ 0.65392749 -0.00290925 -0.00101824], strict conditions hold=False
+P2 equality: susceptible compartment reaches zero (strict positivity fails)

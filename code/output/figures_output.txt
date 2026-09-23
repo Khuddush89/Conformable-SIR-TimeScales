@@ -1,0 +1,10 @@
+  [PASS] fig1_discrete    max |new-ref| = 0.00e+00
+  [PASS] fig2_weekscale   max |new-ref| = 0.00e+00
+  [PASS] fig3_quantum     max |new-ref| = 0.00e+00
+  [PASS] fig4_beta        max |new-ref| = 0.00e+00
+  [PASS] fig5_positivity  max |new-ref| = 0.00e+00
+  wrote fig1_discrete
+  wrote fig2_weekscale
+  wrote fig3_quantum
+  wrote fig4_beta
+  wrote fig5_positivity

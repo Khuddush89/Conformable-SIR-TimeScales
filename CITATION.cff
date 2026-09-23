@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software or the results it reproduces, please cite the paper below."
+title: "Conformable Dynamic SIR Model on Time Scales : reproducibility code"
+type: software
+authors:
+  - family-names: Khuddush
+    given-names: Mahammad
+    orcid: "https://orcid.org/0000-0002-1236-8334"
+    affiliation: "Vignan's Institute of Information Technology (A), Visakhapatnam, India"
+  - family-names: Georgiev
+    given-names: Svetlin G.
+    orcid: "https://orcid.org/0000-0001-8015-4226"
+    affiliation: "Sorbonne University, Paris, France"
+  - family-names: Lobo
+    given-names: Jervin Zen
+    orcid: "https://orcid.org/0000-0002-3224-8049"
+    affiliation: "St. Xavier's College, Mapusa, Goa, India"
+  - family-names: Tikare
+    given-names: Sanket
+    orcid: "https://orcid.org/0000-0002-9000-3031"
+    affiliation: "Ramniranjan Jhunjhunwala College, Mumbai, India"
+license: MIT
+repository-code: "https://github.com/Khuddush89/Conformable-SIR-TimeScales"
+preferred-citation:
+  type: article
+  title: "Exact Solution and Stability Analysis of Conformable Dynamic SIR Model on Time Scales"
+  authors:
+    - family-names: Khuddush
+      given-names: Mahammad
+    - family-names: Georgiev
+      given-names: Svetlin G.
+    - family-names: Lobo
+      given-names: Jervin Zen
+    - family-names: Tikare
+      given-names: Sanket
+  year: 2026

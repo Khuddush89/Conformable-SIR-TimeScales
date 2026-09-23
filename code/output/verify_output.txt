@@ -1,0 +1,86 @@
+PASS integer constant closed vs recurrence: 4.441e-16
+PASS integer constant equation residual: 6.592e-17
+PASS integer constant population sum: 4.441e-16
+PASS integer constant normalisation: 5.551e-16
+PASS integer constant monotonic s,r: 0.000e+00
+PASS integer constant corrected final-size identity: 3.886e-16
+PASS integer variable closed vs recurrence: 2.776e-16
+PASS integer variable equation residual: 9.021e-17
+PASS integer variable population sum: 3.331e-16
+PASS integer variable normalisation: 5.551e-16
+PASS integer variable monotonic s,r: 0.000e+00
+PASS integer variable corrected final-size identity: 3.331e-16
+PASS quarter constant closed vs recurrence: 6.106e-16
+PASS quarter constant equation residual: 4.163e-16
+PASS quarter constant population sum: 9.992e-16
+PASS quarter constant normalisation: 1.665e-15
+PASS quarter constant monotonic s,r: 0.000e+00
+PASS quarter constant corrected final-size identity: 9.437e-16
+PASS quarter variable closed vs recurrence: 5.551e-16
+PASS quarter variable equation residual: 4.684e-16
+PASS quarter variable population sum: 6.661e-16
+PASS quarter variable normalisation: 4.996e-16
+PASS quarter variable monotonic s,r: 0.000e+00
+PASS quarter variable corrected final-size identity: 4.441e-16
+PASS quantum constant closed vs recurrence: 4.441e-16
+PASS quantum constant equation residual: 3.608e-16
+PASS quantum constant population sum: 6.661e-16
+PASS quantum constant normalisation: 6.661e-16
+PASS quantum constant monotonic s,r: 0.000e+00
+PASS quantum constant corrected final-size identity: 5.551e-16
+PASS quantum variable closed vs recurrence: 1.665e-16
+PASS quantum variable equation residual: 4.510e-16
+PASS quantum variable population sum: 2.220e-16
+PASS quantum variable normalisation: 3.331e-16
+PASS quantum variable monotonic s,r: 0.000e+00
+PASS quantum variable corrected final-size identity: 2.220e-16
+PASS harmonic constant closed vs recurrence: 1.110e-15
+PASS harmonic constant equation residual: 6.987e-15
+PASS harmonic constant population sum: 1.332e-15
+PASS harmonic constant normalisation: 8.882e-16
+PASS harmonic constant monotonic s,r: 0.000e+00
+PASS harmonic constant corrected final-size identity: 7.772e-16
+PASS harmonic variable closed vs recurrence: 1.332e-15
+PASS harmonic variable equation residual: 8.419e-15
+PASS harmonic variable population sum: 9.992e-16
+PASS harmonic variable normalisation: 1.221e-15
+PASS harmonic variable monotonic s,r: 0.000e+00
+PASS harmonic variable corrected final-size identity: 8.882e-16
+PASS nonuniform constant closed vs recurrence: 3.886e-16
+PASS nonuniform constant equation residual: 4.528e-16
+PASS nonuniform constant population sum: 4.441e-16
+PASS nonuniform constant normalisation: 8.327e-16
+PASS nonuniform constant monotonic s,r: 0.000e+00
+PASS nonuniform constant corrected final-size identity: 5.551e-16
+PASS nonuniform variable closed vs recurrence: 4.996e-16
+PASS nonuniform variable equation residual: 3.157e-16
+PASS nonuniform variable population sum: 7.772e-16
+PASS nonuniform variable normalisation: 1.055e-15
+PASS nonuniform variable monotonic s,r: 0.000e+00
+PASS nonuniform variable corrected final-size identity: 7.216e-16
+PASS continuous flow a=0.55,b=0.2 vs DOP853: 2.069e-12
+PASS continuous flow a=0.2,b=0.2 vs DOP853: 3.305e-13
+PASS continuous flow a=0.1,b=0.3 vs DOP853: 1.402e-13
+PASS hybrid exact flow and jumps vs independent solve: 2.152e-12
+PASS hybrid sampling invariance: 0.000e+00
+PASS canonical quantum endpoint preserves trajectories: 6.661e-16
+PASS quantum total population: 2.220e-16
+PASS quantum peak at node q^3: 0.000e+00
+PASS threshold multipliers a=0.1,p1=0: 6.939e-18
+PASS threshold multipliers a=0.2,p1=0: 0.000e+00
+PASS threshold multipliers a=0.4,p1=0: 5.551e-17
+PASS threshold multipliers a=0.55,p1=0: 5.551e-17
+PASS threshold multipliers a=0.1,p1=0.2: 1.249e-16
+PASS threshold multipliers a=0.2,p1=0.2: 6.939e-17
+PASS threshold multipliers a=0.4,p1=0.2: 5.551e-17
+PASS threshold multipliers a=0.55,p1=0.2: 1.804e-16
+PASS constant subcritical transmission leaves susceptible survivors: 0.000e+00
+PASS zero rates permit positive limiting infected fraction: 0.000e+00
+PASS Hilger exponential left-node input: 0.000e+00
+PASS integer nonlinear subcritical stability bounds: 0.000e+00
+PASS quarter nonlinear subcritical stability bounds: 0.000e+00
+PASS quantum nonlinear subcritical stability bounds: 0.000e+00
+PASS harmonic nonlinear subcritical stability bounds: 0.000e+00
+PASS nonuniform nonlinear subcritical stability bounds: 0.000e+00
+PASS continuous nonlinear subcritical stability bounds: 0.000e+00
+85/85 checks passed

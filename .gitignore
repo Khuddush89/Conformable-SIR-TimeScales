@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+latex/
+manuscript/
+pdf/
+*.tex
+*.bib
+*Reviewers*
+*SIR_Conformable*.pdf
+
+# Local GitHub/release scratch files
+*.zip
+*.7z
+*.rar
+.env
+.env.*
+.vscode/
+.idea/
+
+# Common LaTeX build artefacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz

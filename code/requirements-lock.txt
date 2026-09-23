@@ -1,0 +1,5 @@
+# Versions used for the recorded verification
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
+colorspacious==1.1.2   # optional, palette_check.py only
